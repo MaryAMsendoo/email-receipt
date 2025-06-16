@@ -121,10 +121,10 @@ export default function Receipt() {
                             <p className='font-[700] text-[gray-700] text-[1rem] leading-[1] text-right pb-3 pt-7'>Download the <br /> Speedax App Today</p>
                             <div className='flex justify-end gap-x-3'>
                                 {/* buttons but can ne change to react NavLinks later */}
-                                <button className='w-[50%] block'>
+                                <button className='w-[40%] block'>
                                     <img src={appleStore} alt="Download Speedax from Apple store" className='rounded' />
                                 </button>
-                                <button className='w-[50%] block'>
+                                <button className='w-[40%] block'>
                                     <img src={appStore} alt="Download Speedax from Apple store" className='rounded' />
                                 </button>
                             </div>
