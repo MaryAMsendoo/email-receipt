@@ -6,6 +6,7 @@ import appleStore from "../assets/appleStore.png";
 import appStore from "../assets/appStore.png";
 
 export default function Receipt() {
+    const name = 'Rejoice';
     return (
         <div className='min-h-screen bg-gray-100 py-4 px-8 sm:py-8 sm:px-6 lg:px-8'>
             <div className='max-w-md mx-auto overflow-hidden'>
@@ -40,7 +41,7 @@ export default function Receipt() {
 
                     {/* Greeting */}
                     <p className='font-semibold text-[#252525]'>
-                        Hi Rejoice,
+                        Hi {name},
                     </p>
 
                     {/* Description */}
